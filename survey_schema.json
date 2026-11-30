@@ -1,0 +1,1034 @@
+[
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "State",
+  "options": [
+   "Texas",
+   "California",
+   "Wisconsin",
+   "Other: ______"
+  ],
+  "raw": "☐ Texas   ☐ California   ☐ Wisconsin   ☐ Other: ______"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Herd size (milking cows)",
+  "options": null,
+  "raw": ""
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Ownership structure",
+  "options": [
+   "Sole prop.",
+   "Partnership",
+   "LLC / Corp",
+   "Cooperative"
+  ],
+  "raw": "☐ Sole prop.   ☐ Partnership   ☐ LLC / Corp   ☐ Cooperative"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Years of operating this farm",
+  "options": [
+   "<5",
+   "5–10",
+   "11–20",
+   ">20"
+  ],
+  "raw": "☐ <5   ☐ 5–10   ☐ 11–20   ☐ >20"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Operator age (Farmer)",
+  "options": [
+   "<35",
+   "35–49",
+   "50–64",
+   "65+"
+  ],
+  "raw": "☐ <35   ☐ 35–49   ☐ 50–64   ☐ 65+"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Land tenure",
+  "options": [
+   "Fully owned",
+   "Mostly owned, some rented",
+   "Mostly rented",
+   "Fully rented"
+  ],
+  "raw": "☐ Fully owned   ☐ Mostly owned, some rented   ☐ Mostly rented   ☐ Fully rented"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "% household income from dairy",
+  "options": [
+   "<25%",
+   "25–50%",
+   "51–75%",
+   ">75%"
+  ],
+  "raw": "☐ <25%   ☐ 25–50%   ☐ 51–75%   ☐ >75%"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "FTE (full-time equivalent labor) (incl. family)",
+  "options": [
+   "1–2",
+   "3–5",
+   "6–10",
+   ">10"
+  ],
+  "raw": "☐ 1–2   ☐ 3–5   ☐ 6–10   ☐ >10"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Succession plan for the next generation",
+  "options": [
+   "Formal, documented",
+   "Informal",
+   "None",
+   "Not applicable"
+  ],
+  "raw": "☐ Formal, documented   ☐ Informal   ☐ None   ☐ Not applicable"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Multigenerational farm?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "raw": "☐ Yes   ☐ No"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Additional enterprises",
+  "options": [
+   "None",
+   "Crops (corn, soybeans, hay, alfalfa, etc.)",
+   "Other livestock",
+   "Agritourism"
+  ],
+  "raw": "☐ None   ☐ Crops (corn, soybeans, hay, alfalfa, etc.)   ☐ Other livestock   ☐ Agritourism"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Family members employed (excl. operator)?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "raw": "☐ Yes   ☐ No"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Average hourly wage, hired labor",
+  "options": [
+   "<$15",
+   "$15–18",
+   "$18–22",
+   ">$22",
+   "N/A- no hired labor"
+  ],
+  "raw": "☐ <$15   ☐ $15–18   ☐ $18–22   ☐ >$22   ☐ N/A- no hired labor"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Labor shortages (past 2 yrs)",
+  "options": [
+   "None",
+   "Seasonal only",
+   "Chronic"
+  ],
+  "raw": "☐ None   ☐ Seasonal only   ☐ Chronic"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Herd beyond milking cows",
+  "options": null,
+  "raw": "Dry cows: ____   Heifers: ____   Calves: ____"
+ },
+ {
+  "table": 0,
+  "section": "SECTION 1: Farm Profile & Operator Characteristics",
+  "question": "Digital recordkeeping (herd/production/finance)",
+  "options": [
+   "Yes — software: ______",
+   "No"
+  ],
+  "raw": "☐ Yes — software: ______   ☐ No"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Milk volume produced (cwt/year)",
+  "description": "",
+  "options": [
+   "<10,000",
+   "10–25,000",
+   "25–50,000",
+   "50–100,000",
+   ">100,000"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <10,000 ☐ 10–25,000 ☐ 25–50,000 ☐ 50–100,000 ☐ >100,000"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Average milk price received ($/cwt)",
+  "description": "",
+  "options": [
+   "<$16",
+   "$16–19",
+   "$19–22",
+   "$22–25",
+   ">$25"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$16 ☐ $16–19 ☐ $19–22 ☐ $22–25 ☐ >$25"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Total farm assets",
+  "description": "Land, buildings, livestock, machinery, equipment- from your balance sheet",
+  "options": [
+   "<$250K",
+   "$250–500K",
+   "$500K–1M",
+   "$1–2M",
+   ">$2M"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$250K ☐ $250–500K ☐ $500K–1M ☐ $1–2M ☐ >$2M"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Total current assets",
+  "description": "Cash, savings, accounts receivable, feed/crop inventory (convertible to cash within 12 mo.)",
+  "options": [
+   "<$25K",
+   "$25–50K",
+   "$50–100K",
+   "$100–250K",
+   ">$250K"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$25K ☐ $25–50K ☐ $50–100K ☐ $100–250K ☐ >$250K"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Total liabilities (all debt)",
+  "description": "All loans, mortgages, credit lines owed- from your balance sheet",
+  "options": [
+   "<$100K",
+   "$100–300K",
+   "$300–600K",
+   "$600K–1M",
+   ">$1M"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$100K ☐ $100–300K ☐ $300–600K ☐ $600K–1M ☐ >$1M"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Total current liabilities",
+  "description": "Debt/loan payments due within the next 12 months",
+  "options": [
+   "<$25K",
+   "$25–50K",
+   "$50–100K",
+   "$100–200K",
+   ">$200K"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$25K ☐ $25–50K ☐ $50–100K ☐ $100–200K ☐ >$200K"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Gross farm revenue (total output)",
+  "description": "Milk sales + livestock sales + other farm income, before expenses",
+  "options": [
+   "<$250K",
+   "$250–500K",
+   "$500K–1M",
+   "$1–2M",
+   ">$2M"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$250K ☐ $250–500K ☐ $500K–1M ☐ $1–2M ☐ >$2M"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Total operating expenses",
+  "description": "Feed, labor, utilities, repairs, supplies- excludes loan principle (Schedule F)",
+  "options": [
+   "<$200K",
+   "$200–400K",
+   "$400–800K",
+   "$800K–1.5M",
+   ">$1.5M"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$200K ☐ $200–400K ☐ $400–800K ☐ $800K–1.5M ☐ >$1.5M"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Annual depreciation",
+  "description": "From tax records or your accountant",
+  "options": [
+   "<$10K",
+   "$10–25K",
+   "$25–50K",
+   "$50–100K",
+   ">$100K"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$10K ☐ $10–25K ☐ $25–50K ☐ $50–100K ☐ >$100K"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Total debt payments made this year",
+  "description": "Sum of all loan principal + interest payments",
+  "options": [
+   "<$10K",
+   "$10–30K",
+   "$30–60K",
+   "$60–120K",
+   ">$120K"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$10K ☐ $10–30K ☐ $30–60K ☐ $60–120K ☐ >$120K"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Income & property taxes paid",
+  "description": "Most recent completed tax year",
+  "options": [
+   "<$5K",
+   "$5–15K",
+   "$15–30K",
+   ">$30K"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$5K ☐ $5–15K ☐ $15–30K ☐ >$30K"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Value of unpaid family/owner labor",
+  "description": "Hours worked × local agricultural wage rate (e.g., 2,000 hrs. × $18/hr.)",
+  "options": [
+   "<$20K",
+   "$20–40K",
+   "$40–70K",
+   ">$70K"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ <$20K ☐ $20–40K ☐ $40–70K ☐ >$70K"
+ },
+ {
+  "table": 1,
+  "section": "SECTION 2: Balance Sheet & Income Statement Data- DBA Inputs",
+  "question": "Net farm income",
+  "description": "Total revenue minus all expenses, before taxes",
+  "options": [
+   "Loss",
+   "$0–25K",
+   "$25–75K",
+   "$75–150K",
+   ">$150K"
+  ],
+  "exact_label": "$ ______",
+  "raw": "☐ Loss ☐ $0–25K ☐ $25–75K ☐ $75–150K ☐ >$150K"
+ },
+ {
+  "table": 2,
+  "section": "SECTION 2B: Financial Management Behavior",
+  "question": "How often do you review farm financial performance?",
+  "options": [
+   "Weekly/Monthly",
+   "Quarterly",
+   "Annually",
+   "Rarely/Never"
+  ],
+  "raw": "☐ Weekly/Monthly   ☐ Quarterly   ☐ Annually   ☐ Rarely/Never"
+ },
+ {
+  "table": 2,
+  "section": "SECTION 2B: Financial Management Behavior",
+  "question": "Work with a financial advisor or consultant?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "raw": "☐ Yes   ☐ No"
+ },
+ {
+  "table": 2,
+  "section": "SECTION 2B: Financial Management Behavior",
+  "question": "Delayed/canceled an investment due to economic uncertainty (past 2 yrs)?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "raw": "☐ Yes   ☐ No"
+ },
+ {
+  "table": 2,
+  "section": "SECTION 2B: Financial Management Behavior",
+  "question": "Biggest constraint to capital investment",
+  "options": [
+   "Cash flow",
+   "Financing access",
+   "ROI uncertainty",
+   "Regulations",
+   "Other"
+  ],
+  "raw": "☐ Cash flow   ☐ Financing access   ☐ ROI uncertainty   ☐ Regulations   ☐ Other"
+ },
+ {
+  "table": 2,
+  "section": "SECTION 2B: Financial Management Behavior",
+  "question": "Applied for state/federal programs (AMMP, EQIP, REAP)? any",
+  "options": [
+   "Yes — which: ______",
+   "No",
+   "Not aware of these programs"
+  ],
+  "raw": "☐ Yes — which: ______   ☐ No   ☐ Not aware of these programs"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Top cost pressures, past 12 mo. (select up to 3)",
+  "options": [
+   "Feed",
+   "Labor",
+   "Energy/fuel",
+   "Milk price volatility",
+   "Equipment/repairs",
+   "Debt repayment"
+  ],
+  "raw": "☐ Feed   ☐ Labor   ☐ Energy/fuel   ☐ Milk price volatility   ☐ Equipment/repairs   ☐ Debt repayment"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Effect of severe weather on costs (past 3 yrs)",
+  "options": [
+   "Significant increase",
+   "Moderate",
+   "Slight",
+   "No effect"
+  ],
+  "raw": "☐ Significant increase   ☐ Moderate   ☐ Slight   ☐ No effect"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Considered exiting dairy farming (past 2 yrs)?",
+  "options": [
+   "Yes, seriously",
+   "Yes, briefly considered",
+   "No"
+  ],
+  "raw": "☐ Yes, seriously   ☐ Yes, briefly considered   ☐ No"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Current strategy",
+  "options": [
+   "Conventional",
+   "AMS/Robotics",
+   "Organic",
+   "Raw milk",
+   "Beef-on-dairy"
+  ],
+  "raw": "☐ Conventional   ☐ AMS/Robotics   ☐ Organic   ☐ Raw milk   ☐ Beef-on-dairy"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "If AMS/Robotics: capital investment per robot box",
+  "options": [
+   "<$100K",
+   "$100–150K",
+   "$150–200K",
+   "$200–275K",
+   ">$275K",
+   "N/A"
+  ],
+  "raw": "☐ <$100K   ☐ $100–150K   ☐ $150–200K   ☐ $200–275K   ☐ >$275K   ☐ N/A"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "If AMS/Robotics: number of units",
+  "options": [
+   "1",
+   "2–3",
+   "4+",
+   "N/A"
+  ],
+  "raw": "☐ 1   ☐ 2–3   ☐ 4+   ☐ N/A"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "If AMS/Robotics: primary benefit observed",
+  "options": [
+   "Milk yield",
+   "Labor savings",
+   "Cow welfare",
+   "Flexibility/quality of life",
+   "N/A"
+  ],
+  "raw": "☐ Milk yield   ☐ Labor savings   ☐ Cow welfare   ☐ Flexibility/quality of life   ☐ N/A"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "If Organic: status",
+  "options": [
+   "Certified",
+   "Transitioning",
+   "Considering",
+   "Not interested"
+  ],
+  "raw": "☐ Certified   ☐ Transitioning   ☐ Considering   ☐ Not interested"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "If Organic: primary motivation",
+  "options": [
+   "Price premium",
+   "Cooperative membership",
+   "Consumer demand",
+   "Environmental values",
+   "N/A"
+  ],
+  "raw": "☐ Price premium   ☐ Cooperative membership   ☐ Consumer demand   ☐ Environmental values   ☐ N/A"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Is raw milk sale legal in your state?",
+  "options": [
+   "Yes",
+   "No",
+   "Unsure"
+  ],
+  "raw": "☐ Yes   ☐ No   ☐ Unsure"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "If Beef-on-dairy: calf disposition",
+  "options": [
+   "Raise to finish",
+   "Sell at birth",
+   "N/A"
+  ],
+  "raw": "☐ Raise to finish   ☐ Sell at birth   ☐ N/A"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Precision technology use (barn sensors, ear tags etc.)",
+  "options": [
+   "Extensive",
+   "Some",
+   "Considering",
+   "None"
+  ],
+  "raw": "☐ Extensive   ☐ Some   ☐ Considering   ☐ None"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Top barrier to adoption (choose 1)",
+  "options": [
+   "Capital cost",
+   "ROI uncertainty",
+   "Tech. knowledge",
+   "Financing access",
+   "Labor/time",
+   "Regulatory"
+  ],
+  "raw": "☐ Capital cost   ☐ ROI uncertainty   ☐ Tech. knowledge   ☐ Financing access   ☐ Labor/time   ☐ Regulatory"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Digital recordkeeping software (if any)",
+  "options": null,
+  "raw": "______________________"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Primary feeding system",
+  "options": [
+   "TMR",
+   "Grazing",
+   "Robotic feeders",
+   "Mixed"
+  ],
+  "raw": "☐ TMR   ☐ Grazing   ☐ Robotic feeders   ☐ Mixed"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Share of feed purchased vs. produced on farm",
+  "options": [
+   "<25% purchased",
+   "25–50%",
+   "50–75%",
+   ">75% purchased"
+  ],
+  "raw": "☐ <25% purchased   ☐ 25–50%   ☐ 50–75%   ☐ >75% purchased"
+ },
+ {
+  "table": 3,
+  "section": "SECTION 3: Economic Pressures, Strategy & Technology",
+  "question": "Weather impact on feed/pasture availability (past 3 yrs)",
+  "options": [
+   "Significant",
+   "Moderate",
+   "Slight",
+   "None"
+  ],
+  "raw": "☐ Significant   ☐ Moderate   ☐ Slight   ☐ None"
+ },
+ {
+  "table": 4,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Cost Effectiveness",
+  "type": "Benefit",
+  "weight_example": "15%",
+  "interpretation": "Overall value for money",
+  "scale": "1   2   3   4   5 6 7 8"
+ },
+ {
+  "table": 4,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Return on Investment",
+  "type": "Benefit",
+  "weight_example": "20%",
+  "interpretation": "Expected or realized financial return",
+  "scale": "1   2   3   4   5 6 7 8"
+ },
+ {
+  "table": 4,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Ease of Use",
+  "type": "Benefit",
+  "weight_example": "10%",
+  "interpretation": "Simplicity of adoption and management",
+  "scale": "1   2   3   4   5 6 7 8"
+ },
+ {
+  "table": 4,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Total Price",
+  "type": "Cost",
+  "weight_example": "15%",
+  "interpretation": "Initial and operating cost burden",
+  "scale": "1   2   3   4   5 6 7 8"
+ },
+ {
+  "table": 4,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Labor Saving",
+  "type": "Benefit",
+  "weight_example": "10%",
+  "interpretation": "Reduction in labor requirement",
+  "scale": "1   2   3   4   5 6 7 8"
+ },
+ {
+  "table": 4,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Inherent Risk",
+  "type": "Cost",
+  "weight_example": "15%",
+  "interpretation": "Risk associated with adoption and operation",
+  "scale": "1   2   3   4   5 6 7 8"
+ },
+ {
+  "table": 4,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Social Values",
+  "type": "Benefit",
+  "weight_example": "7%",
+  "interpretation": "Alignment with family, community & social expectations",
+  "scale": "1   2   3   4   5 6 7 8"
+ },
+ {
+  "table": 4,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Quality of Life",
+  "type": "Benefit",
+  "weight_example": "8%",
+  "interpretation": "Effect on stress, satisfaction, and family life",
+  "scale": "1   2   3   4   5 6 7 8"
+ },
+ {
+  "table": 5,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Cross-check A- Top 3 priorities: 1 (most important)",
+  "options": null,
+  "raw": "_______________________________"
+ },
+ {
+  "table": 5,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Cross-check A- Top 3 priorities: 2",
+  "options": null,
+  "raw": ""
+ },
+ {
+  "table": 5,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Cross-check A- Top 3 priorities: 3",
+  "options": null,
+  "raw": "_______________________________"
+ },
+ {
+  "table": 6,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Cost Effectiveness",
+  "q1": "How would you rate the overall value for money for this practice?",
+  "q2": "Compared with your previous system, how would you rate the economic efficiency (cost vs. output) of this practice?",
+  "q3": "How satisfied are you with the balance between cost and benefit of this practice?",
+  "scale": "Very poor, Poor Average, Good, very good"
+ },
+ {
+  "table": 6,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Return on Investment",
+  "q1": "How satisfied are you with the financial returns from this practice?",
+  "q2": "Rate the effect of this practice on your overall farm income?",
+  "q3": "Rate the profitability of this practice compared to your other management options?",
+  "scale": "Very poor, Poor, Average Good, very good"
+ },
+ {
+  "table": 6,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Ease of Use",
+  "q1": "How easy was it to adopt this practice on your farm?",
+  "q2": "How easy is it to manage this practice daily?",
+  "q3": "How easy was it for workers/family members to learn and use this system?",
+  "scale": "Very poor, Poor, Average Good, very good"
+ },
+ {
+  "table": 6,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Total Price",
+  "q1": "How high was the total initial investment required for this practice?",
+  "q2": "How high are the ongoing operating and maintenance costs?",
+  "q3": "Overall, how would you rate the total cost burden (initial + ongoing) of this practice?",
+  "scale": "Very low, low, medium, high, very high"
+ },
+ {
+  "table": 6,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Labor Saving",
+  "q1": "To what extent has this practice reduced your labor requirements?",
+  "q2": "Has this practice reduced the time needed for routine farm tasks?",
+  "q3": "Has this practice reduced your dependence on hired labor?",
+  "scale": "Very poor, Poor, Average Good, very good"
+ },
+ {
+  "table": 6,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Inherent Risk",
+  "q1": "How risky is this practice under changing milk prices or market instability?",
+  "q2": "How risky is this practice under disease outbreaks, input shortages, or economic shocks?",
+  "q3": "How uncertain are the returns associated with this practice?",
+  "scale": "Very low, low, medium, high, very high"
+ },
+ {
+  "table": 6,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Social Values",
+  "q1": "How well does this practice align with your family values or farm philosophy?",
+  "q2": "How well is this practice accepted by your local community or consumers?",
+  "q3": "How well does this practice support your social or ethical beliefs about farming?",
+  "scale": "Very poor, Poor, Average Good, very good"
+ },
+ {
+  "table": 6,
+  "section": "SECTION 4: MCDA Criterion Importance",
+  "question": "Quality of Life",
+  "q1": "How has this practice affected your overall stress level?",
+  "q2": "How has this practice affected your work-life balance?",
+  "q3": "How has this practice affected your satisfaction with farming as a livelihood?",
+  "scale": "Very poor, Poor, Average Good, very good"
+ },
+ {
+  "table": 7,
+  "section": "SECTION 5A: What-If Price Scenarios",
+  "question": "If milk price fell 15% below today's level, would your top-ranked strategy (Section 5) change?",
+  "options": [
+   "No change",
+   "Yes → new top choice: __________"
+  ],
+  "raw": "☐ No change   ☐ Yes → new top choice: __________"
+ },
+ {
+  "table": 7,
+  "section": "SECTION 5A: What-If Price Scenarios",
+  "question": "If calf/beef prices rose 20%, would your top-ranked strategy change?",
+  "options": [
+   "No change",
+   "Yes → new top choice: __________"
+  ],
+  "raw": "☐ No change   ☐ Yes → new top choice: __________"
+ },
+ {
+  "table": 7,
+  "section": "SECTION 5A: What-If Price Scenarios",
+  "question": "If feed costs rose 20%, would your top-ranked strategy change?",
+  "options": [
+   "No change",
+   "Yes → new top choice: __________"
+  ],
+  "raw": "☐ No change   ☐ Yes → new top choice: __________"
+ },
+ {
+  "table": 8,
+  "section": "SECTION 6: Decision Support Tool & Outlook",
+  "question": "Likelihood to use a free R-Shiny decision tool",
+  "options": [
+   "Very likely",
+   "Likely",
+   "Unsure",
+   "Unlikely"
+  ],
+  "raw": "☐ Very likely   ☐ Likely   ☐ Unsure   ☐ Unlikely"
+ },
+ {
+  "table": 8,
+  "section": "SECTION 6: Decision Support Tool & Outlook",
+  "question": "Most valuable tool feature (choose 1)",
+  "options": [
+   "Financial calculator",
+   "What-if scenarios",
+   "Benchmark comparison",
+   "Resiliency index",
+   "COPRAS ranking tool"
+  ],
+  "raw": "☐ Financial calculator   ☐ What-if scenarios   ☐ Benchmark comparison   ☐ Resiliency index   ☐ COPRAS ranking tool"
+ },
+ {
+  "table": 8,
+  "section": "SECTION 6: Decision Support Tool & Outlook",
+  "question": "Primary 5-year goal",
+  "options": [
+   "Grow",
+   "Maintain",
+   "Transition strategy",
+   "Reduce / exit"
+  ],
+  "raw": "☐ Grow   ☐ Maintain   ☐ Transition strategy   ☐ Reduce / exit"
+ },
+ {
+  "table": 8,
+  "section": "SECTION 6: Decision Support Tool & Outlook",
+  "question": "Overall, which single strategy offers the BEST long-term resilience for your farm?",
+  "options": [
+   "Automation",
+   "Organic",
+   "Raw milk",
+   "Beef-on-dairy",
+   "Conventional",
+   "Undecided"
+  ],
+  "raw": "☐ Automation   ☐ Organic   ☐ Raw milk   ☐ Beef-on-dairy   ☐ Conventional   ☐ Undecided"
+ },
+ {
+  "table": 8,
+  "section": "SECTION 6: Decision Support Tool & Outlook",
+  "question": "Why? (one line used as a check against your COPRAS ranking above)",
+  "options": null,
+  "raw": ""
+ },
+ {
+  "table": 8,
+  "section": "SECTION 6: Decision Support Tool & Outlook",
+  "question": "Greatest challenge today (one line)",
+  "options": null,
+  "raw": "_______________________________________________"
+ },
+ {
+  "table": 8,
+  "section": "SECTION 6: Decision Support Tool & Outlook",
+  "question": "How do you typically evaluate a new investment?",
+  "options": [
+   "Personal experience",
+   "Peer recommendations",
+   "Financial modeling",
+   "Extension input",
+   "Online tools"
+  ],
+  "raw": "☐ Personal experience   ☐ Peer recommendations   ☐ Financial modeling   ☐ Extension input   ☐ Online tools"
+ },
+ {
+  "table": 8,
+  "section": "SECTION 6: Decision Support Tool & Outlook",
+  "question": "Primary response to economic uncertainty",
+  "options": [
+   "Delay investment",
+   "Reduce herd size",
+   "Diversify income",
+   "Seek financing",
+   "No change"
+  ],
+  "raw": "☐ Delay investment   ☐ Reduce herd size   ☐ Diversify income   ☐ Seek financing   ☐ No change"
+ },
+ {
+  "table": 9,
+  "section": "SECTION 6A: Animal Welfare, Health & Biosecurity Risk",
+  "question": "Welfare protocols or certifications in place?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "raw": "☐ Yes   ☐ No"
+ },
+ {
+  "table": 9,
+  "section": "SECTION 6A: Animal Welfare, Health & Biosecurity Risk",
+  "question": "Avian influenza (H5N1) concern/outbreak in herd (past 2 yrs)",
+  "options": [
+   "Outbreak occurred",
+   "Concerned, no outbreak",
+   "Not concerned"
+  ],
+  "raw": "☐ Outbreak occurred   ☐ Concerned, no outbreak   ☐ Not concerned"
+ },
+ {
+  "table": 9,
+  "section": "SECTION 6A: Animal Welfare, Health & Biosecurity Risk",
+  "question": "If outbreak: production losses or culling?",
+  "options": [
+   "Yes",
+   "No",
+   "N/A"
+  ],
+  "raw": "☐ Yes   ☐ No   ☐ N/A"
+ },
+ {
+  "table": 9,
+  "section": "SECTION 6A: Animal Welfare, Health & Biosecurity Risk",
+  "question": "Concerned about New World Screwworm / emerging pests?",
+  "options": [
+   "Yes, have a prevention plan",
+   "Yes, no plan yet",
+   "Not concerned"
+  ],
+  "raw": "☐ Yes, have a prevention plan   ☐ Yes, no plan yet   ☐ Not concerned"
+ },
+ {
+  "table": 9,
+  "section": "SECTION 6A: Animal Welfare, Health & Biosecurity Risk",
+  "question": "Most common health challenge",
+  "options": [
+   "Mastitis",
+   "Metabolic disorders",
+   "Respiratory issues",
+   "Lameness",
+   "Other"
+  ],
+  "raw": "☐ Mastitis   ☐ Metabolic disorders   ☐ Respiratory issues   ☐ Lameness   ☐ Other"
+ },
+ {
+  "table": 9,
+  "section": "SECTION 6A: Animal Welfare, Health & Biosecurity Risk",
+  "question": "Vaccination program reviewed",
+  "options": [
+   "Annually",
+   "Less often",
+   "No formal program"
+  ],
+  "raw": "☐ Annually   ☐ Less often   ☐ No formal program"
+ },
+ {
+  "table": 9,
+  "section": "SECTION 6A: Animal Welfare, Health & Biosecurity Risk",
+  "question": "AI-based health monitoring (sensors for rumination, temperature, activity)?",
+  "options": [
+   "Yes",
+   "No",
+   "Considering"
+  ],
+  "raw": "☐ Yes   ☐ No   ☐ Considering"
+ },
+ {
+  "table": 10,
+  "section": "SECTION 7: Follow-Up Participation, Dissemination & Consent",
+  "question": "Willing to join a follow-up interview & farm visit ($50)?",
+  "options": [
+   "Yes",
+   "No",
+   "Maybe- contact me first"
+  ],
+  "raw": "☐ Yes   ☐ No   ☐ Maybe- contact me first"
+ },
+ {
+  "table": 10,
+  "section": "SECTION 7: Follow-Up Participation, Dissemination & Consent",
+  "question": "Contact name (optional; confidential)",
+  "options": null,
+  "raw": "_______________________________________________"
+ },
+ {
+  "table": 10,
+  "section": "SECTION 7: Follow-Up Participation, Dissemination & Consent",
+  "question": "Phone or email (optional; confidential)",
+  "options": null,
+  "raw": "_______________________________________________"
+ },
+ {
+  "table": 10,
+  "section": "SECTION 7: Follow-Up Participation, Dissemination & Consent",
+  "question": "Preferred way to receive your performance results",
+  "options": [
+   "Newsletter",
+   "Project website",
+   "Workshop/Field Day",
+   "Email summary",
+   "Not interested"
+  ],
+  "raw": "☐ Newsletter   ☐ Project website   ☐ Workshop/Field Day   ☐ Email summary   ☐ Not interested"
+ }
+]
